@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="47" fill="#072427" stroke="#C6A15B" stroke-width="4" />
+  <circle cx="50" cy="50" r="39" fill="none" stroke="#E5CFA0" stroke-width="1.5" stroke-opacity="0.7" />
+  <text x="50" y="63" text-anchor="middle" fill="#E5CFA0" font-family="Georgia, serif" font-size="40" font-weight="600">SP</text>
+</svg>
